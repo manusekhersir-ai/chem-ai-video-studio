@@ -1,0 +1,24 @@
+{
+  "name": "CHEM AI – Comic Video Studio",
+  "short_name": "CHEM AI",
+  "description": "AI-powered comic video editor with zero-crop framing, camera movements, subtitles, music ducking, and real video export right in your browser.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#090d16",
+  "theme_color": "#0ea5e9",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='42' fill='%23090d16'/%3E%3Crect x='22' y='22' width='148' height='148' rx='32' fill='%230ea5e9'/%3E%3Cpath d='M72 60l68 36-68 36V60z' fill='%2304131c'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='108' fill='%23090d16'/%3E%3Crect x='56' y='56' width='400' height='400' rx='84' fill='%230ea5e9'/%3E%3Cpath d='M192 160l180 96-180 96V160z' fill='%2304131c'/%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
